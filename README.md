@@ -1,16 +1,25 @@
-## Hi there 👋
+# Maykoo Cunha
 
-<!--
-**MaykooCunha/MaykooCunha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre Mim
 
-Here are some ideas to get you started:
+Sou um profissional em formação na área de **[Análise e Desenvolvimento de Sistemas]**. Meu foco atual é me formar e me qualificar pra ser um profissional preparado para o mercado de trabalho.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Habilidades Técnicas
+
+- **Linguagens:** HTML5, CSS3, JavaScript (Básico/Intermediário)
+- **Frameworks/Bibliotecas:** [Ex: Bootstrap, React.js (se aplicável)]
+- **Ferramentas:** Git, GitHub, VS Code, Figma (Básico)
+- **Outras:** Design Responsivo, Metodologias Ágeis (Scrum)
+
+## Contato
+
+- **E-mail:** maykoocunha@gmail.com
+
+## Projetos e Interesses
+
+### Projeto Atual: Prática de CSS
+
+Este repositório contém os exercícios práticos da disciplina de [Nome da Disciplina] focados em:
+- Estruturação de layouts usando Flexbox e Grid.
+- Formatação e estilização de páginas de Receita, Listagens e Formulário de Login.
+
