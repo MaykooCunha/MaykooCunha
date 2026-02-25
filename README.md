@@ -6,7 +6,7 @@ Sou um profissional em formação na área de **[Análise e Desenvolvimento de S
 
 ## Habilidades Técnicas
 
-- **Linguagens:** HTML5, CSS3, JavaScript (Básico/Intermediário)
+- **Linguagens:** Java, HTML5, CSS3, JavaScript, Angular, Kotlin (Básico/Intermediário)
 - **Frameworks/Bibliotecas:** [Ex: Bootstrap, React.js (se aplicável)]
 - **Ferramentas:** Git, GitHub, VS Code, Figma (Básico)
 - **Outras:** Design Responsivo, Metodologias Ágeis (Scrum)
